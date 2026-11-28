@@ -1,6 +1,6 @@
 {
  "fecha": "2026-11-28",
- "generado": "2026-11-28 13:51",
+ "generado": "2026-11-28 21:50",
  "fuentes": {
   "Ayuntamiento de Zaragoza": 63,
   "Teatro Principal": 2
@@ -50,6 +50,22 @@
    "programa": "Programa Mayores con Ganas (octubre-diciembre 2026)",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/315452",
    "tipo": "Otras",
+   "destacado": true,
+   "solo_hoy": true,
+   "infantil": false
+  },
+  {
+   "titulo": "¿Quieres leer personas? No juzges a un libro por su portada: IX Edición Biblioteca Humana",
+   "hora": "11:00",
+   "lugar": "Centro Socioeducativo las Armas",
+   "direccion": "Plaza Mariano de Cavia, 2, Planta -1",
+   "barrio": "Junta Municipal Casco Histórico",
+   "transporte": "",
+   "descripcion": "Os invitamos a una nueva edición de la Biblioteca Humana en Zaragoza. Esta octava edición tendrá lugar el sábado 28 de noviembre 2026, en Centro Socioeducativo Las Armas . ¿Qué es la Biblioteca Humana? La Biblioteca Humana es un lugar que te permite 'leer' a personas que se encuentran encasilladas en algún estereotipo, conocer la historia que hay detrás y romper con esos prejuicios que todavía permanecen en nuestra sociedad. El lema de la Biblioteca Humana es \"unjudge someone\" un juego de palabras que podríamos traducir como 'desjuzga' a alguien, porque el prejuicio ya lo tenemos interiorizado, ahora lo tenemos que arrancar. Se trata de un proyecto innovador cuyo objetivo es contribuir a mej",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/398c7d34366f078e.jpg",
+   "programa": "",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/316652",
+   "tipo": "Congresos y Jornadas",
    "destacado": true,
    "solo_hoy": true,
    "infantil": false
@@ -130,22 +146,6 @@
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317571",
    "tipo": "Otras",
-   "destacado": true,
-   "solo_hoy": true,
-   "infantil": false
-  },
-  {
-   "titulo": "¿Quieres leer personas? No juzges a un libro por su portada: IX Edición Biblioteca Humana",
-   "hora": "12:00",
-   "lugar": "Centro Socioeducativo las Armas",
-   "direccion": "Plaza Mariano de Cavia, 2, Planta -1",
-   "barrio": "Junta Municipal Casco Histórico",
-   "transporte": "",
-   "descripcion": "Os invitamos a una nueva edición de la Biblioteca Humana en Zaragoza. Esta octava edición tendrá lugar el sábado 28 de noviembre 2026, en Centro Socioeducativo Las Armas . ¿Qué es la Biblioteca Humana? La Biblioteca Humana es un lugar que te permite 'leer' a personas que se encuentran encasilladas en algún estereotipo, conocer la historia que hay detrás y romper con esos prejuicios que todavía permanecen en nuestra sociedad. El lema de la Biblioteca Humana es \"unjudge someone\" un juego de palabras que podríamos traducir como 'desjuzga' a alguien, porque el prejuicio ya lo tenemos interiorizado, ahora lo tenemos que arrancar. Se trata de un proyecto innovador cuyo objetivo es contribuir a mej",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/398c7d34366f078e.jpg",
-   "programa": "",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/316652",
-   "tipo": "Congresos y Jornadas",
    "destacado": true,
    "solo_hoy": true,
    "infantil": false
@@ -376,7 +376,7 @@
   },
   {
    "titulo": "Titizé. Un sueño en Venecia",
-   "hora": "17:00",
+   "hora": "21:00",
    "lugar": "Teatro Principal",
    "direccion": "Coso, 57",
    "barrio": "Casco Histórico",
@@ -384,7 +384,7 @@
    "descripcion": "",
    "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/f520bed70061690e.jpg",
    "programa": "",
-   "enlace": "https://teatroprincipalzaragoza.com/evento/titize-un-sueno-en-venecia/2026-11-28/",
+   "enlace": "https://teatroprincipalzaragoza.com/evento/titize-un-sueno-en-venecia/2026-11-28/2/",
    "tipo": "Teatro",
    "destacado": false,
    "solo_hoy": true,
@@ -471,22 +471,6 @@
    "infantil": false
   },
   {
-   "titulo": "Megalópolis",
-   "hora": "11:00",
-   "lugar": "CaixaForum Zaragoza",
-   "direccion": "AVENIDA JOSÉ ANSELMO CLAVÉ, 10",
-   "barrio": "Junta Municipal Delicias",
-   "transporte": "22, 31",
-   "descripcion": "Taller familiar.",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/89995ca457fecbf0.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317627",
-   "tipo": "Otras",
-   "destacado": true,
-   "solo_hoy": false,
-   "infantil": false
-  },
-  {
    "titulo": "Los secretos de Pixar",
    "hora": "11:00",
    "lugar": "CaixaForum Zaragoza",
@@ -503,22 +487,6 @@
    "infantil": false
   },
   {
-   "titulo": "Winter Garden - Mercado Gourmet",
-   "hora": "11:00",
-   "lugar": "Parque Grande, José Antonio Labordeta",
-   "direccion": "Paseo Isabel la Católica, 75",
-   "barrio": "Junta Municipal Universidad",
-   "transporte": "",
-   "descripcion": "",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317088",
-   "tipo": "Fiestas",
-   "destacado": true,
-   "solo_hoy": false,
-   "infantil": false
-  },
-  {
    "titulo": "Pista de Trineos Neumáticos",
    "hora": "11:00",
    "lugar": "Plaza del Pilar",
@@ -529,6 +497,22 @@
    "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317389",
+   "tipo": "Fiestas",
+   "destacado": true,
+   "solo_hoy": false,
+   "infantil": false
+  },
+  {
+   "titulo": "Carrusel Dreamland",
+   "hora": "11:00",
+   "lugar": "Plaza del Pilar",
+   "direccion": "Pza. del Pilar, 15",
+   "barrio": "Junta Municipal Casco Histórico",
+   "transporte": "",
+   "descripcion": "",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317368",
    "tipo": "Fiestas",
    "destacado": true,
    "solo_hoy": false,
@@ -583,6 +567,22 @@
    "infantil": false
   },
   {
+   "titulo": "Belén de Judea",
+   "hora": "11:00",
+   "lugar": "Plaza del Pilar",
+   "direccion": "Pza. del Pilar, 15",
+   "barrio": "Junta Municipal Casco Histórico",
+   "transporte": "",
+   "descripcion": "El belén más grande de Europa a tamaño real. Más de 100 figuras que recrean la tradición y los oficios aragoneses. Este año como novedad contará con un nuevo establo y nuevos animales a tamaño real. EL MISTERIO DEL BELÉN En horario de apertura del belén. Se entregará un papel con las instrucciones del juego y habrá disponible también un código QR en la entrada para jugar. Para todos los públicos. Programa financiado por Infraestructura Verde de Zaragoza. Más info en www.lastribusdelparque.es",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/7585217c3347c2e9.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/316989",
+   "tipo": "Exhibición, proyección, competición",
+   "destacado": true,
+   "solo_hoy": false,
+   "infantil": false
+  },
+  {
    "titulo": "Entrada Ruta de Caesaraugusta + visita guiada",
    "hora": "11:15",
    "lugar": "Museo del Foro de Caesaraugusta",
@@ -594,22 +594,6 @@
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317085",
    "tipo": "Visitas Guiadas",
-   "destacado": true,
-   "solo_hoy": false,
-   "infantil": false
-  },
-  {
-   "titulo": "Artefacto. El secreto de las cosas",
-   "hora": "11:30",
-   "lugar": "CaixaForum Zaragoza",
-   "direccion": "AVENIDA JOSÉ ANSELMO CLAVÉ, 10",
-   "barrio": "Junta Municipal Delicias",
-   "transporte": "22, 31",
-   "descripcion": "Taller familiar.",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/89995ca457fecbf0.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317635",
-   "tipo": "Otras",
    "destacado": true,
    "solo_hoy": false,
    "infantil": false
@@ -631,7 +615,7 @@
    "infantil": false
   },
   {
-   "titulo": "Árbol de los Deseos",
+   "titulo": "Visitas a Papá Noel",
    "hora": "11:30",
    "lugar": "Plaza del Pilar",
    "direccion": "Pza. del Pilar, 15",
@@ -640,8 +624,24 @@
    "descripcion": "",
    "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
    "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317295",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317379",
    "tipo": "Fiestas",
+   "destacado": true,
+   "solo_hoy": false,
+   "infantil": false
+  },
+  {
+   "titulo": "Historias sumergidas",
+   "hora": "12:00",
+   "lugar": "CaixaForum Zaragoza",
+   "direccion": "AVENIDA JOSÉ ANSELMO CLAVÉ, 10",
+   "barrio": "Junta Municipal Delicias",
+   "transporte": "22, 31",
+   "descripcion": "Visita en familia.",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/89995ca457fecbf0.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317647",
+   "tipo": "Otras",
    "destacado": true,
    "solo_hoy": false,
    "infantil": false
