@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-18",
- "generado": "2026-12-18 11:27",
+ "generado": "2026-12-18 17:42",
  "fuentes": {
-  "Ayuntamiento de Zaragoza": 78,
+  "Ayuntamiento de Zaragoza": 77,
   "Teatro Principal": 1
  },
  "eventos": [
@@ -274,22 +274,6 @@
    "programa": "",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/318053",
    "tipo": "Exhibición, proyección, competición",
-   "destacado": true,
-   "solo_hoy": true,
-   "infantil": false
-  },
-  {
-   "titulo": "CONCIERTO \"Versiones Imposibles\" con Melus & Velilla",
-   "hora": "18:00",
-   "lugar": "Biblioteca Pública de Casetas",
-   "direccion": "C/ Del Palacio, 15",
-   "barrio": "Junta Vecinal Casetas",
-   "transporte": "Bús Área de Zaragoza",
-   "descripcion": "Concierto \"Versiones Imposibles\" con Melus & Velilla con motivo de las X JORNADAS DE LA ROCKOTECA \"EL HORNO\". Entrada libre hasta completar aforo. Dirigido a todos los públicos. Más información, Biblioteca Pública Municipal Casetas, C/ Del Palacio, 15, 50620 Zaragoza - 876536521. Email: bibliotecas-casetas@zaragoza.es Horario: De lunes a viernes de 10:30 a 13:30h y de 16:30 a 20h.",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/49ff2af0864d22ac.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/318130",
-   "tipo": "Otras",
    "destacado": true,
    "solo_hoy": true,
    "infantil": false
@@ -641,6 +625,22 @@
    "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/bc86de3e0e211d37.jpg",
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317521",
+   "tipo": "Otras",
+   "destacado": true,
+   "solo_hoy": true,
+   "infantil": false
+  },
+  {
+   "titulo": "Tour Amor y dolor.",
+   "hora": "21:00",
+   "lugar": "Teatro de las Esquinas",
+   "direccion": "Vía Univérsitas 30-32, esquina con Duquesa Villahermosa",
+   "barrio": "Junta Municipal Delicias",
+   "transporte": "Ci1, Ci2, 21, 22, 24, 31, 32, 33, 36, 38 y 42.",
+   "descripcion": "Fernandocosta",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317079",
    "tipo": "Otras",
    "destacado": true,
    "solo_hoy": true,
