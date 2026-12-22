@@ -1,9 +1,9 @@
 {
  "fecha": "2026-12-22",
- "generado": "2026-12-22 03:38",
+ "generado": "2026-12-22 12:20",
  "fuentes": {
   "Ayuntamiento de Zaragoza": 63,
-  "Teatro Principal": null
+  "Teatro Principal": 0
  },
  "eventos": [
   {
@@ -82,6 +82,22 @@
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317935",
    "tipo": "Exhibición, proyección, competición",
+   "destacado": true,
+   "solo_hoy": true,
+   "infantil": false
+  },
+  {
+   "titulo": "Dreaming Bubbles",
+   "hora": "17:00",
+   "lugar": "Teatro de las Esquinas",
+   "direccion": "Vía Univérsitas 30-32, esquina con Duquesa Villahermosa",
+   "barrio": "Junta Municipal Delicias",
+   "transporte": "Ci1, Ci2, 21, 22, 24, 31, 32, 33, 36, 38 y 42.",
+   "descripcion": "Whitedream",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317097",
+   "tipo": "Otras",
    "destacado": true,
    "solo_hoy": true,
    "infantil": false
@@ -247,6 +263,22 @@
    "infantil": true
   },
   {
+   "titulo": "Cía. La Tal. El Carillón.",
+   "hora": "18:00",
+   "lugar": "Plaza San Francisco",
+   "direccion": "Pza. San Francisco",
+   "barrio": "Junta Municipal Universidad",
+   "transporte": "",
+   "descripcion": "",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317220",
+   "tipo": "Exhibición, proyección, competición",
+   "destacado": true,
+   "solo_hoy": true,
+   "infantil": false
+  },
+  {
    "titulo": "Partidas de hombre lobo de castronegro",
    "hora": "18:00",
    "lugar": "Zona Joven Las Fuentes",
@@ -343,22 +375,6 @@
    "infantil": false
   },
   {
-   "titulo": "Cía. La Tal. El Carillón.",
-   "hora": "19:00",
-   "lugar": "Plaza San Francisco",
-   "direccion": "Pza. San Francisco",
-   "barrio": "Junta Municipal Universidad",
-   "transporte": "",
-   "descripcion": "",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317220",
-   "tipo": "Exhibición, proyección, competición",
-   "destacado": true,
-   "solo_hoy": true,
-   "infantil": false
-  },
-  {
    "titulo": "Voy a pasármelo bien. Elisa Caro.",
    "hora": "19:00",
    "lugar": "Plaza del Pilar",
@@ -386,22 +402,6 @@
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/318007",
    "tipo": "Exhibición, proyección, competición",
-   "destacado": true,
-   "solo_hoy": true,
-   "infantil": false
-  },
-  {
-   "titulo": "Dreaming Bubbles",
-   "hora": "19:30",
-   "lugar": "Teatro de las Esquinas",
-   "direccion": "Vía Univérsitas 30-32, esquina con Duquesa Villahermosa",
-   "barrio": "Junta Municipal Delicias",
-   "transporte": "Ci1, Ci2, 21, 22, 24, 31, 32, 33, 36, 38 y 42.",
-   "descripcion": "Whitedream",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317097",
-   "tipo": "Otras",
    "destacado": true,
    "solo_hoy": true,
    "infantil": false
@@ -599,6 +599,22 @@
    "infantil": false
   },
   {
+   "titulo": "Magicus Zaragoza",
+   "hora": "11:00",
+   "lugar": "Aula de Naturaleza (Parque Jose Antonio Labordeta)",
+   "direccion": "Paseo Mariano Renovales s/n",
+   "barrio": "Junta Municipal Universidad",
+   "transporte": "",
+   "descripcion": "Magicus Zaragoza regresa esta Navidad con una edición más inmersiva, sorprendente y llena de novedades, en la que se esperan más de 15.000 visitantes. Desde su estreno en 2023, más de 50.000 personas han disfrutado de esta experiencia creada por Las Tribus del Parque. Los visitantes recorrerán los 5 Reinos de la Naturaleza y volverán a descubrir espacios tan especiales como el Laboratorio de los Sueños, el Invernadero de los Deseos y otros rincones mágicos, que incorporarán nuevas sorpresas y experiencias. Como gran novedad, llega El Desván Quitamiedos, un espacio para enfrentarse a los miedos a través del juego y la imaginación. Una aventura familiar que combina fantasía, diversión y educac",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/adef5ce1f63c66ed.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/316614",
+   "tipo": "Otras",
+   "destacado": true,
+   "solo_hoy": false,
+   "infantil": false
+  },
+  {
    "titulo": "Pista de Patinaje sobre Hielo",
    "hora": "11:00",
    "lugar": "Plaza del Pilar",
@@ -615,32 +631,16 @@
    "infantil": false
   },
   {
-   "titulo": "Carrusel Dreamland",
+   "titulo": "MERCADO NAVIDEÑO DE LA ASOCIACIÓN DE EXPOSITORES DE ZARAGOZA",
    "hora": "11:00",
-   "lugar": "Plaza del Pilar",
-   "direccion": "Pza. del Pilar, 15",
-   "barrio": "Junta Municipal Casco Histórico",
+   "lugar": "Plaza Aragón",
+   "direccion": "Pza. de Aragón",
+   "barrio": "Junta Municipal Centro",
    "transporte": "",
-   "descripcion": "",
+   "descripcion": "Artesanía local, regalos únicos y piezas traídas de otros mundos. Del 5 de diciembre al 6 de enero. De 11 a 14:30 h y de 17 a 21 h. Vísperas y festivos, de 11 a 23 h.",
    "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
    "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317368",
-   "tipo": "Fiestas",
-   "destacado": true,
-   "solo_hoy": false,
-   "infantil": false
-  },
-  {
-   "titulo": "Express Navideño",
-   "hora": "11:00",
-   "lugar": "Plaza del Pilar",
-   "direccion": "Pza. del Pilar, 15",
-   "barrio": "Junta Municipal Casco Histórico",
-   "transporte": "",
-   "descripcion": "",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317366",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317160",
    "tipo": "Fiestas",
    "destacado": true,
    "solo_hoy": false,
