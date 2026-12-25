@@ -1,6 +1,6 @@
 {
  "fecha": "2026-12-25",
- "generado": "2026-12-25 00:25",
+ "generado": "2026-12-25 12:26",
  "fuentes": {
   "Ayuntamiento de Zaragoza": 34,
   "Teatro Principal": 1
@@ -199,22 +199,6 @@
    "infantil": false
   },
   {
-   "titulo": "Express Navideño",
-   "hora": "11:00",
-   "lugar": "Plaza del Pilar",
-   "direccion": "Pza. del Pilar, 15",
-   "barrio": "Junta Municipal Casco Histórico",
-   "transporte": "",
-   "descripcion": "",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317366",
-   "tipo": "Fiestas",
-   "destacado": true,
-   "solo_hoy": false,
-   "infantil": false
-  },
-  {
    "titulo": "Belén de Judea",
    "hora": "11:00",
    "lugar": "Plaza del Pilar",
@@ -226,6 +210,22 @@
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/316989",
    "tipo": "Exhibición, proyección, competición",
+   "destacado": true,
+   "solo_hoy": false,
+   "infantil": false
+  },
+  {
+   "titulo": "Visitas a la Casita de Papá Noel",
+   "hora": "11:30",
+   "lugar": "Plaza del Pilar",
+   "direccion": "Pza. del Pilar, 15",
+   "barrio": "Junta Municipal Casco Histórico",
+   "transporte": "",
+   "descripcion": "",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317376",
+   "tipo": "Fiestas",
    "destacado": true,
    "solo_hoy": false,
    "infantil": false
@@ -289,6 +289,22 @@
    "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317374",
+   "tipo": "Fiestas",
+   "destacado": true,
+   "solo_hoy": false,
+   "infantil": false
+  },
+  {
+   "titulo": "Express Navideño",
+   "hora": "16:30",
+   "lugar": "Plaza del Pilar",
+   "direccion": "Pza. del Pilar, 15",
+   "barrio": "Junta Municipal Casco Histórico",
+   "transporte": "",
+   "descripcion": "",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317366",
    "tipo": "Fiestas",
    "destacado": true,
    "solo_hoy": false,
@@ -391,22 +407,6 @@
    "infantil": false
   },
   {
-   "titulo": "Visitas a la Casita de Papá Noel",
-   "hora": "17:30",
-   "lugar": "Plaza del Pilar",
-   "direccion": "Pza. del Pilar, 15",
-   "barrio": "Junta Municipal Casco Histórico",
-   "transporte": "",
-   "descripcion": "",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317376",
-   "tipo": "Fiestas",
-   "destacado": true,
-   "solo_hoy": false,
-   "infantil": false
-  },
-  {
    "titulo": "Buzón Real",
    "hora": "18:00",
    "lugar": "Ayuntamiento de Zaragoza. Plaza del Pilar",
@@ -450,6 +450,22 @@
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317088",
    "tipo": "Fiestas",
+   "destacado": true,
+   "solo_hoy": false,
+   "infantil": false
+  },
+  {
+   "titulo": "Ruta de la Luz: Sigue la Estrella",
+   "hora": "19:00",
+   "lugar": "Calle Alfonso",
+   "direccion": "C/ Alfonso I, 14",
+   "barrio": "Junta Municipal Casco Histórico",
+   "transporte": "",
+   "descripcion": "Espectáculo de luces y música en la calle Alfonso",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317045",
+   "tipo": "Otras",
    "destacado": true,
    "solo_hoy": false,
    "infantil": false
@@ -530,22 +546,6 @@
    "programa": "",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/316279",
    "tipo": "Fiestas",
-   "destacado": true,
-   "solo_hoy": false,
-   "infantil": false
-  },
-  {
-   "titulo": "Ruta de la Luz: Sigue la Estrella",
-   "hora": "21:30",
-   "lugar": "Calle Alfonso",
-   "direccion": "C/ Alfonso I, 14",
-   "barrio": "Junta Municipal Casco Histórico",
-   "transporte": "",
-   "descripcion": "Espectáculo de luces y música en la calle Alfonso",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317045",
-   "tipo": "Otras",
    "destacado": true,
    "solo_hoy": false,
    "infantil": false
