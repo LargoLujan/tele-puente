@@ -1,9 +1,9 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26 11:54",
+ "generado": "2026-12-26 17:49",
  "fuentes": {
   "Ayuntamiento de Zaragoza": 76,
-  "Teatro Principal": null
+  "Teatro Principal": 2
  },
  "eventos": [
   {
@@ -391,6 +391,22 @@
    "infantil": false
   },
   {
+   "titulo": "Oliver Twist el musical",
+   "hora": "20:00",
+   "lugar": "Teatro Principal",
+   "direccion": "Coso, 57",
+   "barrio": "Casco Histórico",
+   "transporte": "",
+   "descripcion": "",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/d5ab8a371d1ef667.jpg",
+   "programa": "",
+   "enlace": "https://teatroprincipalzaragoza.com/evento/oliver-twist-el-musical/2026-12-26/",
+   "tipo": "Teatro",
+   "destacado": false,
+   "solo_hoy": true,
+   "infantil": false
+  },
+  {
    "titulo": "PRESTAMOS INVISIBLES",
    "hora": "09:30",
    "lugar": "Biblioteca Pública Rafael Andolz (Almozara)",
@@ -487,22 +503,6 @@
    "infantil": false
   },
   {
-   "titulo": "Laboratorio de Mirada Documental con Diego Ibarra",
-   "hora": "10:00",
-   "lugar": "Galería Spectrum",
-   "direccion": "C/ Concepción Arenal, 19",
-   "barrio": "Junta Municipal Universidad",
-   "transporte": "24",
-   "descripcion": "El objetivo de este curso consiste en guiar a fotógrafos en el desarrollo de proyectos personales en foto periodismo, abarcando todas las etapas: desde la concepción hasta la ejecución y la promoción, y proporcionando herramientas para que el alumnado encuentren su propia voz narrativa, auténtica y personal.",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/cbd89a452ef57bfa.jpg",
-   "programa": "",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/318127",
-   "tipo": "Otras",
-   "destacado": true,
-   "solo_hoy": false,
-   "infantil": false
-  },
-  {
    "titulo": "Bus Diurno con decoración navideña",
    "hora": "10:30",
    "lugar": "Zaragoza Turismo",
@@ -529,6 +529,38 @@
    "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/89995ca457fecbf0.jpg",
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317646",
+   "tipo": "Otras",
+   "destacado": true,
+   "solo_hoy": false,
+   "infantil": false
+  },
+  {
+   "titulo": "Visita a la Real Maestranza de Caballería",
+   "hora": "11:00",
+   "lugar": "Oficina de Turismo Plaza del Pilar",
+   "direccion": "C/ Santiago, 22",
+   "barrio": "Junta Municipal Casco Histórico",
+   "transporte": "",
+   "descripcion": "",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/c2e5b853979ce127.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/318258",
+   "tipo": "Otras",
+   "destacado": true,
+   "solo_hoy": false,
+   "infantil": false
+  },
+  {
+   "titulo": "La aldea del sol",
+   "hora": "11:00",
+   "lugar": "CaixaForum Zaragoza",
+   "direccion": "AVENIDA JOSÉ ANSELMO CLAVÉ, 10",
+   "barrio": "Junta Municipal Delicias",
+   "transporte": "22, 31",
+   "descripcion": "Taller familiar.",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/2156dd1d60723ae6.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317727",
    "tipo": "Otras",
    "destacado": true,
    "solo_hoy": false,
@@ -567,7 +599,7 @@
    "infantil": false
   },
   {
-   "titulo": "Carrusel Dreamland",
+   "titulo": "Express Navideño",
    "hora": "11:00",
    "lugar": "Plaza del Pilar",
    "direccion": "Pza. del Pilar, 15",
@@ -576,23 +608,7 @@
    "descripcion": "",
    "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
    "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317368",
-   "tipo": "Fiestas",
-   "destacado": true,
-   "solo_hoy": false,
-   "infantil": false
-  },
-  {
-   "titulo": "Pista de Trineos Neumáticos",
-   "hora": "11:00",
-   "lugar": "Plaza del Pilar",
-   "direccion": "Pza. del Pilar, 15",
-   "barrio": "Junta Municipal Casco Histórico",
-   "transporte": "",
-   "descripcion": "",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317389",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317366",
    "tipo": "Fiestas",
    "destacado": true,
    "solo_hoy": false,
@@ -615,33 +631,17 @@
    "infantil": false
   },
   {
-   "titulo": "Entrada Ruta de Caesaraugusta + visita guiada",
-   "hora": "11:15",
-   "lugar": "Museo del Foro de Caesaraugusta",
-   "direccion": "Pza. de la Seo, 2.",
-   "barrio": "Junta Municipal Casco Histórico",
-   "transporte": "28, 39, 35, 39, 43, N2, N7",
-   "descripcion": "Entrada Ruta de Caesaraugusta + visita guiada Entrada con visita guiada a los cuatro museos de la Ruta de Caesaraugusta. Se realiza todos los sabados del año a las 11:15h, excepto el primer fin de semana de cada mes. Comienzo de la visita: Museo del Foro de Caesaraugusta. Precio general : 7 € Compra de entradas",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/6892e6b2c8af8617.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317085",
-   "tipo": "Visitas Guiadas",
-   "destacado": true,
-   "solo_hoy": false,
-   "infantil": false
-  },
-  {
-   "titulo": "Árbol de los Deseos",
-   "hora": "11:30",
+   "titulo": "Belén de Judea",
+   "hora": "11:00",
    "lugar": "Plaza del Pilar",
    "direccion": "Pza. del Pilar, 15",
    "barrio": "Junta Municipal Casco Histórico",
    "transporte": "",
-   "descripcion": "",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
+   "descripcion": "El belén más grande de Europa a tamaño real. Más de 100 figuras que recrean la tradición y los oficios aragoneses. Este año como novedad contará con un nuevo establo y nuevos animales a tamaño real. EL MISTERIO DEL BELÉN En horario de apertura del belén. Se entregará un papel con las instrucciones del juego y habrá disponible también un código QR en la entrada para jugar. Para todos los públicos. Programa financiado por Infraestructura Verde de Zaragoza. Más info en www.lastribusdelparque.es",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/7585217c3347c2e9.jpg",
    "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317295",
-   "tipo": "Fiestas",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/316989",
+   "tipo": "Exhibición, proyección, competición",
    "destacado": true,
    "solo_hoy": false,
    "infantil": false
