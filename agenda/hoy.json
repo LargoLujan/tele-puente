@@ -1,9 +1,9 @@
 {
  "fecha": "2026-12-26",
- "generado": "2026-12-26 00:23",
+ "generado": "2026-12-26 11:54",
  "fuentes": {
   "Ayuntamiento de Zaragoza": 76,
-  "Teatro Principal": 2
+  "Teatro Principal": null
  },
  "eventos": [
   {
@@ -21,22 +21,6 @@
    "destacado": true,
    "solo_hoy": true,
    "infantil": false
-  },
-  {
-   "titulo": "Día del Niño.",
-   "hora": "11:00",
-   "lugar": "Pabellón Sociocultural Miralbueno",
-   "direccion": "Camino del Pilón, 143",
-   "barrio": "Junta Vecinal Miralbueno",
-   "transporte": "",
-   "descripcion": "Hinchables, juegos infantiles y actuación de Las Pekas a las 18 h.",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
-   "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317232",
-   "tipo": "Fiestas",
-   "destacado": true,
-   "solo_hoy": true,
-   "infantil": true
   },
   {
    "titulo": "Charraire. Garabato y Cuchufleta en busca del tesoro.",
@@ -117,6 +101,22 @@
    "destacado": true,
    "solo_hoy": true,
    "infantil": false
+  },
+  {
+   "titulo": "Día del Niño.",
+   "hora": "14:00",
+   "lugar": "Pabellón Sociocultural Miralbueno",
+   "direccion": "Camino del Pilón, 143",
+   "barrio": "Junta Vecinal Miralbueno",
+   "transporte": "",
+   "descripcion": "Hinchables, juegos infantiles y actuación de Las Pekas a las 18 h.",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317232",
+   "tipo": "Fiestas",
+   "destacado": true,
+   "solo_hoy": true,
+   "infantil": true
   },
   {
    "titulo": "Navidad Ucraniana",
@@ -391,22 +391,6 @@
    "infantil": false
   },
   {
-   "titulo": "Oliver Twist el musical",
-   "hora": "20:00",
-   "lugar": "Teatro Principal",
-   "direccion": "Coso, 57",
-   "barrio": "Casco Histórico",
-   "transporte": "",
-   "descripcion": "",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/d5ab8a371d1ef667.jpg",
-   "programa": "",
-   "enlace": "https://teatroprincipalzaragoza.com/evento/oliver-twist-el-musical/2026-12-26/",
-   "tipo": "Teatro",
-   "destacado": false,
-   "solo_hoy": true,
-   "infantil": false
-  },
-  {
    "titulo": "PRESTAMOS INVISIBLES",
    "hora": "09:30",
    "lugar": "Biblioteca Pública Rafael Andolz (Almozara)",
@@ -503,16 +487,16 @@
    "infantil": false
   },
   {
-   "titulo": "Taller familiar: Gotas de Ilusión",
-   "hora": "10:30",
-   "lugar": "Museo del Fuego y de los Bomberos",
-   "direccion": "C/ Santiago Ramón y Cajal, 32",
-   "barrio": "Junta Municipal Casco Histórico",
-   "transporte": "23, 33, 34, 52, N2, N3, N7",
-   "descripcion": "\"Tú también puedes\" es el cuento protagonizado por un petirrojo que gota a gota intenta apagar un incendio y una niña que siguiendo su ejemplo tiene una idea para ayudar a mejorar el mundo. Despierta la consciencia para crear un mundo mejor. Y qué lugar mejor para descubrir este cuento, y todo lo que nos propone, que el Museo del Fuego y de los Bomberos. En este taller, mientras recorremos el Museo encontraremos la inspiración para realizar el taller de gotas. Esta activida d está pensada para público intergeneracional. La actividad es gratuita pero es necesario reservar una plaza para cada persona que vaya a acudir, a partir de los 3 años. Sesiones: miércoles 23 de diciembre, a las 10.30 h ",
-   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/d2b0dc313fa5b63e.jpg",
-   "programa": "Museo del Fuego y de los Bomberos - Familias",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317999",
+   "titulo": "Laboratorio de Mirada Documental con Diego Ibarra",
+   "hora": "10:00",
+   "lugar": "Galería Spectrum",
+   "direccion": "C/ Concepción Arenal, 19",
+   "barrio": "Junta Municipal Universidad",
+   "transporte": "24",
+   "descripcion": "El objetivo de este curso consiste en guiar a fotógrafos en el desarrollo de proyectos personales en foto periodismo, abarcando todas las etapas: desde la concepción hasta la ejecución y la promoción, y proporcionando herramientas para que el alumnado encuentren su propia voz narrativa, auténtica y personal.",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/cbd89a452ef57bfa.jpg",
+   "programa": "",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/318127",
    "tipo": "Otras",
    "destacado": true,
    "solo_hoy": false,
@@ -615,16 +599,16 @@
    "infantil": false
   },
   {
-   "titulo": "MERCADO NAVIDEÑO DE LA ASOCIACIÓN DE EXPOSITORES DE ZARAGOZA",
+   "titulo": "Sweet Palace",
    "hora": "11:00",
-   "lugar": "Plaza Aragón",
-   "direccion": "Pza. de Aragón",
-   "barrio": "Junta Municipal Centro",
+   "lugar": "Plaza del Pilar",
+   "direccion": "Pza. del Pilar, 15",
+   "barrio": "Junta Municipal Casco Histórico",
    "transporte": "",
-   "descripcion": "Artesanía local, regalos únicos y piezas traídas de otros mundos. Del 5 de diciembre al 6 de enero. De 11 a 14:30 h y de 17 a 21 h. Vísperas y festivos, de 11 a 23 h.",
+   "descripcion": "",
    "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
    "programa": "Navidad",
-   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317160",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317296",
    "tipo": "Fiestas",
    "destacado": true,
    "solo_hoy": false,
@@ -642,6 +626,22 @@
    "programa": "Navidad",
    "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317085",
    "tipo": "Visitas Guiadas",
+   "destacado": true,
+   "solo_hoy": false,
+   "infantil": false
+  },
+  {
+   "titulo": "Árbol de los Deseos",
+   "hora": "11:30",
+   "lugar": "Plaza del Pilar",
+   "direccion": "Pza. del Pilar, 15",
+   "barrio": "Junta Municipal Casco Histórico",
+   "transporte": "",
+   "descripcion": "",
+   "imagen": "https://largolujan.github.io/tele-puente/agenda/fotos/0dfe7da08cfcfff2.jpg",
+   "programa": "Navidad",
+   "enlace": "https://www.zaragoza.es/sede/servicio/cultura/evento/317295",
+   "tipo": "Fiestas",
    "destacado": true,
    "solo_hoy": false,
    "infantil": false
